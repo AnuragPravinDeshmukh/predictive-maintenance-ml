@@ -1,125 +1,134 @@
-# ⚙️ Predictive Maintenance System
+# ⚙️ Predictive Maintenance System Using Machine Learning
 
-<p align="center">
-
-  **An Intelligent Industrial Machine Failure Prediction System**
-
-  Built using Python, Streamlit, Scikit-learn, XGBoost and Plotly.
-
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-  ![XGBoost](https://img.shields.io/badge/XGBoost-189F75?style=for-the-badge)
-  ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-  ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
-</p>
+An intelligent Machine Learning-based system that predicts potential industrial machine failures using operational and sensor data. The project uses an optimized **XGBoost Classifier** to identify potential failures and help industries reduce unexpected machine breakdowns, downtime, and maintenance costs.
 
 ---
 
-## 📌 Overview
+## 📌 Table of Contents
 
-Predictive Maintenance is a Machine Learning-based web application designed to predict potential industrial machine failures using machine operational and sensor data.
-
-The application uses a pre-trained **XGBoost classification pipeline** to analyze machine parameters and estimate the probability of failure.
-
-It provides an interactive dashboard where users can enter machine readings, view prediction results, analyze sensor conditions, and maintain prediction history.
-
-The primary goal is to help industries identify potential machine failures earlier, reduce unexpected downtime, and support better maintenance planning.
+- Project Overview
+- Problem Statement
+- Project Objectives
+- Application Interface
+- Features
+- Technologies Used
+- Machine Learning Workflow
+- Model Performance
+- Project Structure
+- Installation and Execution
+- How to Use the Application
+- Future Improvements
+- Author
 
 ---
 
-## 🖥️ Application Preview
+## 1. Project Overview
 
-### Dashboard
+Predictive Maintenance is an approach that uses historical machine data and Machine Learning to identify potential equipment failures before they happen.
 
-The dashboard provides an overview of prediction activities through KPI cards and interactive visualizations.
+This project analyzes machine operational parameters and predicts whether a machine is likely to experience a failure.
 
-![Dashboard](screenshots/dashboard.png)
+An XGBoost classification algorithm is used to train the prediction model. The trained model is intended to be integrated with an interactive Streamlit application, allowing users to provide machine readings and obtain predictions.
 
-### Machine Failure Prediction
+## 2. Problem Statement
 
-Users can enter machine information and sensor readings to generate failure predictions.
+Unexpected machine failures can cause:
+- Production downtime.
+- Increased maintenance costs.
+- Equipment damage.
+- Reduced operational efficiency.
+- Production delays.
 
-![Machine Prediction](screenshots/prediction.png)
+Traditional maintenance approaches often depend on fixed maintenance schedules or repairs after breakdowns.
+
+This project explores a data-driven approach to predict potential failures in advance.
+
+## 3. Project Objectives
+
+- Analyze industrial machine sensor data.
+- Perform data cleaning and preprocessing.
+- Identify important features related to machine failures.
+- Train an XGBoost classification model.
+- Evaluate model performance using classification metrics.
+- Optimize the prediction threshold.
+- Develop an interactive application for machine failure prediction.
+
+---
+
+## 4. Application Interface
+
+The application interface is designed to make machine failure prediction simple and understandable.
+
+### Application Dashboard
+
+<img width="1908" height="952" alt="Screenshot 2026-12-15 184624" src="https://github.com/user-attachments/assets/53ffb884-1caa-41e3-8720-76eeec8d9089" />
+
+### Machine Input Interface
+
+<img width="1911" height="1022" alt="Screenshot 2026-12-15 184656" src="https://github.com/user-attachments/assets/b77f9780-304f-44cb-9ad3-52273c8e17f1" />
+
+### Prediction Results
+
+<img width="1900" height="868" alt="Screenshot 2026-12-15 184925" src="https://github.com/user-attachments/assets/97481cbb-8618-412e-98fa-a735ea21e0a0" />
 
 ### Sensor Analysis
 
-Interactive Plotly gauges and sensor deviation comparisons help users understand machine operating conditions.
+<img width="1917" height="1035" alt="Screenshot 2026-12-15 184707" src="https://github.com/user-attachments/assets/ed625a5d-04ed-4bd4-ab1c-a870c45862ef" />
 
-![Sensor Analysis](screenshots/sensor-analysis.png)
+### About Project
 
-### Prediction History
-
-View previous prediction results, filter records, search history, and download prediction data as CSV.
-
-![Prediction History](screenshots/history.png)
-
-> **Note:** Add your actual application screenshots to the `screenshots/` folder using the filenames shown above.
+<img width="1908" height="993" alt="Screenshot 2026-12-15 184717" src="https://github.com/user-attachments/assets/5b8bdde3-3d6c-4ddc-9aac-bf5f62ef7a08" />
 
 ---
 
-## ✨ Key Features
+## 5. Key Features
 
-### 1. Interactive Dashboard
-- Total Predictions
-- Normal Predictions
-- Failure Alerts
-- Historical Model Accuracy
-- Interactive session activity charts
-- Empty-state handling when no predictions exist
-
-### 2. Machine Failure Prediction
-- Three-section sensor input form.
-- Machine Information.
-- Temperature Readings.
-- Mechanical Readings.
-- Input validation.
-- Failure probability calculation.
-- Interactive Plotly probability gauge.
-- Classification based on an optimized threshold of 0.45.
-- Maintenance recommendations.
-
-### 3. Sensor Analysis
-- Interactive gauges for five numeric sensor parameters.
-- Sensor readings with appropriate measurement units.
-- Standardized deviation comparison against the training StandardScaler baseline.
-- Session-based sensor comparison charts.
-
-### 4. Prediction History
-- Session-based prediction history.
-- Search functionality.
-- Machine type filtering.
-- Prediction status filtering.
-- CSV export.
-- Confirmation before clearing history.
+- **Machine Failure Prediction:** Predicts potential machine failures using trained ML models.
+- **XGBoost Classification:** Uses XGBoost for classification.
+- **Threshold Optimization:** Uses an optimized classification threshold.
+- **Interactive Interface:** Provides a user-friendly application interface.
+- **Model Evaluation:** Evaluates performance using multiple classification metrics.
+- **Data-Driven Approach:** Uses machine operational data for prediction.
 
 ---
 
-## 🧠 Machine Learning Model
+## 6. Technologies Used
 
-The project uses an **XGBoost Classifier** for machine failure prediction.
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Exploratory data analysis |
+| Scikit-learn | Preprocessing and evaluation |
+| XGBoost | Machine Learning algorithm |
+| Streamlit | Web application |
+| Joblib | Model serialization |
 
-The trained model is saved as a serialized preprocessing and classification pipeline.
+---
 
-### Model Workflow
+## 7. Machine Learning Workflow
 
-```mermaid
-flowchart TD
-    A["Machine Sensor Dataset"] --> B["Exploratory Data Analysis"]
-    B --> C["Data Cleaning & Preprocessing"]
-    C --> D["Feature Preparation"]
-    D --> E["Train-Test Split"]
-    E --> F["XGBoost Model Training"]
-    F --> G["Model Evaluation"]
-    G --> H["Threshold Optimization"]
-    H --> I["Save Trained Pipeline"]
-    I --> J["Streamlit Application"]
-    J --> K["Machine Failure Prediction"]
-```
+The project follows these steps:
 
-### Model Performance
+1. Dataset Collection
+2. Exploratory Data Analysis (EDA)
+3. Data Cleaning
+4. Data Preprocessing
+5. Feature Selection
+6. Train-Test Split
+7. XGBoost Model Training
+8. Model Evaluation
+9. Threshold Optimization
+10. Model Saving
+11. Application Integration
 
-The final evaluated XGBoost model achieved the following results:
+---
+
+## 8. Model Performance
+
+The final XGBoost model achieved the following evaluation results:
 
 | Evaluation Metric | Score |
 |---|---:|
@@ -128,148 +137,70 @@ The final evaluated XGBoost model achieved the following results:
 | Recall | 70.59% |
 | F1-Score | 79.34% |
 
-**Important:** These are historical test-set evaluation results, not guaranteed real-world prediction accuracy.
+### Understanding the Results
 
-### Decision Threshold
+- **Accuracy:** Percentage of correct predictions.
+- **Precision:** How many predicted failures were actually failures.
+- **Recall:** How many actual failures were correctly identified.
+- **F1-Score:** Balance between precision and recall.
 
-The application uses an optimized classification threshold of **0.45**.
-
-- Probability below 0.45: Normal Prediction
-- Probability equal to or above 0.45: Failure Alert
-
-This threshold is used to convert the model's predicted failure probability into a classification result.
+The recall score is particularly important in predictive maintenance because missing an actual machine failure can be costly.
 
 ---
 
-## 🛠️ Technologies Used
-
-| Technology | Application |
-|---|---|
-| Python | Core programming |
-| Pandas | Data manipulation |
-| NumPy | Numerical operations |
-| Scikit-learn | Preprocessing and model evaluation |
-| XGBoost | Failure classification |
-| Plotly | Interactive visualizations |
-| Streamlit | Web application |
-| Joblib / Pickle | Model serialization |
-| Unittest | Application testing |
-
----
-
-## 📂 Project Structure
+## 9. Project Structure
 
 ```text
-Predictive-Maintenance/
+predictive-maintenance-ml/
 │
-├── .streamlit/
-│   └── config.toml
+├── data/
+│   └── dataset.csv
+│
+├── notebooks/
+│   └── predictive_maintenance.ipynb
 │
 ├── models/
 │   ├── predictive_maintenance_xgboost.pkl
 │   └── best_threshold.pkl
 │
-├── app/
-│   ├── __init__.py
-│   ├── app.py
-│   ├── prediction.py
-│   ├── dashboard.py
-│   └── components.py
-│
-├── tests/
-│   └── test_prediction.py
-│
 ├── screenshots/
 │   ├── dashboard.png
-│   ├── prediction.png
-│   ├── sensor-analysis.png
-│   └── history.png
+│   ├── input-interface.png
+│   └── prediction-result.png
 │
+├── app.py
 ├── requirements.txt
-├── .gitignore
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
-### Main Files Explained
-
-| File | Description |
-|---|---|
-| `app/app.py` | Main Streamlit entry point and navigation |
-| `app/prediction.py` | Model loading, input validation and ML inference |
-| `app/dashboard.py` | Dashboard, prediction, sensor analysis and about pages |
-| `app/components.py` | UI components, CSS, KPI cards and Plotly charts |
-| `models/predictive_maintenance_xgboost.pkl` | Saved preprocessing and XGBoost pipeline |
-| `models/best_threshold.pkl` | Saved decision threshold |
-| `tests/test_prediction.py` | Unit and Streamlit UI integration tests |
-| `requirements.txt` | Required Python libraries |
+*The above structure is illustrative. Update it according to your actual project folders and filenames.*
 
 ---
 
-## 🧪 Running Tests
+## 10. How to Use the Application
 
-The project includes unit tests and Streamlit UI integration tests.
-
-To execute the test suite, run:
-
-```powershell
-python -m unittest discover -s tests -v
-```
-
-The command discovers and executes the test cases inside the `tests` directory.
+1. Open the Predictive Maintenance application.
+2. Navigate to the machine prediction section.
+3. Enter the required machine operational and sensor parameters.
+4. Click the prediction button.
+5. View the predicted machine condition.
+6. Review the prediction result.
 
 ---
 
-## 🔍 Sample Test Inputs
+## 11. Future Improvements
 
-You can use the following sample inputs to test the application.
-
-### Normal Operating Example
-
-| Parameter | Value |
-|---|---:|
-| Machine Type | M |
-| Air Temperature | 298.1 K |
-| Process Temperature | 308.6 K |
-| Rotational Speed | 1551 RPM |
-| Torque | 42.8 Nm |
-| Tool Wear | 0 min |
-
-### Potential Failure Example
-
-| Parameter | Value |
-|---|---:|
-| Machine Type | L |
-| Air Temperature | 302.5 K |
-| Process Temperature | 311.0 K |
-| Rotational Speed | 1250 RPM |
-| Torque | 68.0 Nm |
-| Tool Wear | 220 min |
-
-*These are sample test inputs. Actual predictions depend on the trained model and its preprocessing pipeline.*
-
----
-
-## 🔮 Future Improvements
-
-- Real-time industrial sensor integration.
-- IoT-based machine monitoring.
-- Machine failure type classification.
-- Maintenance scheduling recommendations.
+- Real-time IoT sensor integration.
+- Machine failure type prediction.
+- Maintenance recommendation system.
+- Real-time machine health monitoring.
 - Cloud deployment.
-- Advanced prediction analytics.
-- Historical machine health monitoring.
+- Advanced model monitoring and performance tracking.
 
 ---
 
-## ⚠️ Disclaimer
-
-This project is developed for educational and demonstration purposes.
-
-The predictions are based on a trained Machine Learning model and should not be treated as a replacement for professional industrial inspection or maintenance procedures.
-
----
-
-## 👨‍💻 Author
+## 12. Author
 
 **Anurag Deshmukh**
 
@@ -279,10 +210,8 @@ GitHub: [AnuragPravinDeshmukh](https://github.com/AnuragPravinDeshmukh)
 
 ---
 
-<p align="center">
+## ⭐ If You Find This Project Useful
 
-  **Built with Python, Machine Learning and Streamlit.**
+Feel free to explore the repository and share your feedback.
 
-  ⭐ If you find this project interesting, consider giving the repository a star!
-
-</p>
+**Built with Python, Machine Learning and XGBoost.**
